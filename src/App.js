@@ -82,8 +82,8 @@ function App() {
       <main>
         <div className="card upload-card">
           <h2>1. Upload Documents</h2>
-          <p>Upload .txt or image files (.png, .jpg) to the knowledge base.</p>
-          <input id="file-input" type="file" onChange={handleFileChange} accept=".txt,.png,.jpg,.jpeg" />
+          <p>Upload text, PDF, DOCX, or image files to the knowledge base.</p>
+          <input id="file-input" type="file" onChange={handleFileChange} accept=".txt,.png,.jpg,.jpeg,.pdf,.docx" />
           <button onClick={handleUpload} disabled={uploading || !file}>
             {uploading ? 'Uploading...' : 'Upload'}
           </button>
